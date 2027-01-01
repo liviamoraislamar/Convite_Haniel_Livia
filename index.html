@@ -253,6 +253,7 @@ footer .fim span{font:400 .72em/1 Bellefair,serif}
 @media(max-width:820px){#ops legend{width:100%;text-align:center}#ops-lista{margin-inline:auto}}@media(max-width:370px){#itens button.modelo{font-size:19px}}
 #pct{grid-template-columns:repeat(var(--n),minmax(0,1fr))}
 @media(max-width:480px){#pct#pct{grid-template-columns:1fr 1fr}#pct label:last-child:nth-child(odd){grid-column:1/-1}}
+#avisa-lua .campos+p{margin:-4px 0 18px}#avisa-lua .campos+p,#parte>p:last-child{text-wrap:balance}
 </style>
 </head>
 <body>
@@ -305,7 +306,7 @@ footer .fim span{font:400 .72em/1 Bellefair,serif}
      <fieldset><legend id="rot-qtd">Com quanto você quer ajudar?</legend><div class="pct" id="pct"></div></fieldset>
      <p class="margem" id="margem">O valor inclui uma pequena margem, porque o preço da loja pode mudar.</p>
      <div class="pix"><div><p>Chave Pix (e-mail)</p><p class="chave" id="chave-casa"></p><p id="pixnome-casa"></p></div><button class="bt" type="button" id="copiar-casa">Copiar chave</button></div>
-     <p>Depois do Pix, avise a gente pelo WhatsApp.</p>
+     <p>Depois do Pix, clique em “Confirmar presente” para nos enviar uma mensagem no WhatsApp.</p>
     </div>
     <fieldset class="vou" id="entrega"><legend>Como o presente vai chegar?</legend><div><label><input type="radio" name="entrega" id="entrega-nao" checked>Vou levar no dia</label><label><input type="radio" name="entrega" id="entrega-sim">Vou mandar entregar</label></div></fieldset>
     <p id="endereco-casa" role="status" hidden>Que bom! Clique em confirmar presente que enviaremos o endereço pelo WhatsApp.</p>
@@ -320,8 +321,9 @@ footer .fim span{font:400 .72em/1 Bellefair,serif}
    <fieldset aria-labelledby="t-lua"><div class="cotas" id="cotas"></div></fieldset>
    <div id="cota" aria-live="polite"></div>
    <div id="pix" class="pix"><div><p>Chave Pix (e-mail)</p><p id="chave" class="chave"></p><p id="pixnome"></p></div><button class="bt" type="button" id="copiar">Copiar chave</button></div>
-   <div id="avisa-lua"><p>Depois do Pix, avise a gente pelo WhatsApp.</p>
+   <div id="avisa-lua">
     <div class="campos"><label for="quem-lua">Seu nome<input type="text" id="quem-lua" autocomplete="name"></label><label for="valor" id="campo-valor" hidden>Valor do presente (R$)<input type="text" id="valor" inputmode="decimal"></label></div>
+    <p>Depois do Pix, clique em “Confirmar presente” para nos enviar uma mensagem no WhatsApp.</p>
     <p id="erro-lua" class="erro" role="alert" hidden></p>
     <a class="bt" id="confirma-lua" href="https://wa.me/" target="_blank" rel="noopener">Confirmar presente</a>
     <p id="aviso-lua" class="aviso" role="status" hidden>Abrimos o WhatsApp com a mensagem pronta. É só enviar.</p></div>
