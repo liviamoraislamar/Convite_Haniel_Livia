@@ -415,7 +415,7 @@ $('confirma').addEventListener('click',e=>{if($('quem').value.trim()){$('aviso')
 $('pop-casa').addEventListener('close',()=>passo(''));
 $('cotas').innerHTML=D.cotas.map((c,i)=>`<label><input type="radio" name="cota" id="cota-${i}" ${i==1?'checked':''}><span class="arco"><img src="${c[2]}" alt="" loading="lazy"></span><b>${c[0]}</b>${c[1]}</label>`).join('');
 const cota=()=>{const c=D.cotas[[...document.getElementsByName('cota')].findIndex(e=>e.checked)];
- $('cota').innerHTML=`<span>${c[0]==='Valor livre'?'Você escolhe o valor e envia':'Sua cota é de '+c[0]+'. Envie'} pela chave Pix abaixo.</span>`+(D.cotasConfirmadas?'':falta('Valores e nomes das cotas são exemplos'))};
+ $('cota').innerHTML=`<span>${c[0]==='Valor livre'?'Você escolhe o valor e envia':'Você selecionou: '+c[0]+'. Envie'} pela chave Pix abaixo.</span>`+(D.cotasConfirmadas?'':falta('Valores e nomes das cotas são exemplos'))};
 const lua=()=>{const c=D.cotas[[...document.getElementsByName('cota')].findIndex(e=>e.checked)][0],livre=c==='Valor livre',n=$('quem-lua').value.trim(),x=$('valor').value.replace(/^\s*R\$\s*/i,'').trim(),v=livre?(/^[\d.,\s]*[1-9][\d.,\s]*$/.test(x)?'R$ '+x:''):c;
  $('campo-valor').hidden=!livre;$('confirma-lua').href=zap(`Olá casal, aqui é ${n}. Gostaria de presentear vocês com ${v} para a Lua de Mel de vocês!`);return!n?['quem-lua','Escreva o seu nome antes de confirmar.']:!v?['valor','Escreva o valor do presente em números, por exemplo 150.']:null};
 const mudaLua=()=>{lua();$('erro-lua').hidden=$('aviso-lua').hidden=true};
